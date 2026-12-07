@@ -6,42 +6,42 @@ const products = [
       name: "Oversized T-Shirt",
       price: 2990,
       category: "T-Shirts",
-      image: "images/tshirt.jpg"
+      image: "tshirt.jpg"
   },
   {
       id: 2,
       name: "Cargo Pants",
       price: 4990,
       category: "Pants",
-      image: "images/cargo.jpg"
+      image: "Cargo.jpg"
   },
   {
       id: 3,
       name: "Classic Hoodie",
       price: 5490,
       category: "Hoodies",
-      image: "images/hoodie.jpg"
+      image:"hoodie.jpg"
   },
   {
       id: 4,
       name: "Premium Polo",
       price: 3490,
       category: "T-Shirts",
-      image: "images/polo.jpg"
+      image: "polo.jpg"
   },
   {
       id: 5,
       name: "Denim Jeans",
       price: 4590,
       category: "Pants",
-      image: "images/jeans.jpg"
+      image: "jeans.jpg"
   },
   {
       id: 6,
       name: "Urban Cap",
       price: 1490,
       category: "Accessories",
-      image: "images/cap.jpg"
+      image: "cap.jpg"
   }
 ];
 
