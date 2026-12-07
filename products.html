@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Urban Wear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement">
+        Explore our latest collection
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">URBAN WEAR.</a>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="cart.html">
+                    Cart (<span id="cart-count">0</span>)
+                </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="shop-page">
+
+        <h1>Shop Our Collection</h1>
+        <p>Discover your everyday essentials.</p>
+
+        <div class="shop-filters">
+
+            <input type="search"
+                id="searchInput"
+                placeholder="Search products...">
+
+            <select id="categoryFilter">
+                <option value="All">All Categories</option>
+                <option value="T-Shirts">T-Shirts</option>
+                <option value="Pants">Pants</option>
+                <option value="Hoodies">Hoodies</option>
+                <option value="Accessories">Accessories</option>
+            </select>
+
+        </div>
+
+        <div class="product-grid" id="all-products">
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Urban Wear.</p>
+        <p>Demo E-commerce Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
